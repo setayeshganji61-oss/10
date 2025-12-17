@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+int main()
+{                                         سوال 3 فصل 3
+int n1,n2,n3;
+float ave;
+cout<<"Enter3 integer number:";
+cin>>n1>>n2>>n3;
+ave=(n1+n2+n3)/3;
+cout<<"average of this number is:"<<ave<<endl;
+}//and of main
